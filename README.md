@@ -1,7 +1,6 @@
 # Currency Converter
 
-![](https://github.com/simranlotey/react-currency-converter/blob/master/src/components/Images/demo-1.png)
-![](https://github.com/simranlotey/react-currency-converter/blob/master/src/components/Images/demo-2.png)
+
 
 The React Currency Converter is a web application that enables users to perform currency conversions using the [API](https://www.exchangerate-api.com/). With a simple and user-friendly interface, this app allows users to select the currencies they want to convert from and to, specify the amount, and instantly get the converted result. This app provides real-time exchange rate data for over 150+ currencies. It is built using React, TypeScript, Bootstrap, Axios, and Moment libraries.
 
@@ -49,12 +48,10 @@ yarn install
 yarn start
 ```
 
-5. Open your web browser and visit [http://localhost:3000](http://localhost:3000) to access the app.
+
 
 ## Contributing
 
 We welcome contributions to enhance the functionality and user experience of the React Currency Converter. If you find any bugs or want to add new features, please feel free to open an issue or submit a pull request. We appreciate your help in making this project better!
 
 ## Acknowledgments
-
-- This project utilizes the [API](https://www.exchangerate-api.com/) for currency conversion data. We are grateful for their services.
